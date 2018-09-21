@@ -9,6 +9,8 @@
 #### Clase C21
 * Método m1()  
 * Método m2()   
+> ###### Mejoras C21  
+> * Método m3()  
 
 #### Clase C22
 * Método mA()  
@@ -16,6 +18,8 @@
 #### Clase 31
 * Método m1()  
 * Método m2()  
+> ###### Mejoras C31  
+> * Método mB()  
 
 #### Clase C32
 * Método mA()  
